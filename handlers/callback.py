@@ -1,5 +1,5 @@
 from pickletools import bytes_types
-from tkinter import Image
+from PIL import Image
 from aiogram.filters.callback_data import CallbackData
 
 import asyncio
